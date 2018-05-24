@@ -1,6 +1,7 @@
 # Do zainstalowania:
 <b />
 -Microsoft Visual Community 2017 - https://www.visualstudio.com/pl/downloads/?rr=https%3A%2F%2Fwww.google.pl%2F
+<b />
 -Microsoft Sql Server Express - https://www.microsoft.com/pl-pl/sql-server/sql-server-editions-express
 Tutoriale:
 Aplikacja - https://www.youtube.com/watch?v=Et2khGnrIqc&t=670s
