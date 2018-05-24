@@ -6,11 +6,11 @@
 <br />
 Tutoriale:
 <br />
-Aplikacja - https://www.youtube.com/watch?v=Et2khGnrIqc&t=670s
+**Aplikacja** - https://www.youtube.com/watch?v=Et2khGnrIqc&t=670s
 <br />
-Instalacja MSSE (my instalujemy Express) - https://www.youtube.com/watch?v=yasfZuou3zI
+**Instalacja MSSE (my instalujemy Express)** - https://www.youtube.com/watch?v=yasfZuou3zI
 <br />
-SQL (Baza Danych):
+**SQL (Baza Danych):**
 <br />
 https://www.youtube.com/watch?v=SperI96edtA&t=922s
 <br />
